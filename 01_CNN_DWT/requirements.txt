@@ -1,0 +1,11 @@
+# Paper 1 (CNN-DWT V4). Versions recorded in the executed notebook (Colab, T4 GPU):
+#   torch 2.14.1+cu130, medmnist 3.0.2. Other versions were not recorded by the notebook.
+# On Colab only medmnist and cryptography are installed by the notebook itself (%pip, cell 1).
+torch
+numpy
+pandas
+matplotlib
+scikit-image
+medmnist==3.0.2
+cryptography
+pytest

@@ -1,0 +1,11 @@
+ID,configuration,training
+AB01,CNN only,50 epochs
+AB02,DWT only,none
+AB03,CNN + DWT,50 epochs
+AB04,GAN only,50 epochs
+AB05,CCM only,none
+AB06,GAN + CCM,AB04 weights
+AB07,Autoencoder only,50 epochs
+AB08,AES-256-GCM only,none
+AB09,CNN + DWT + GAN + AE + CCM (no AES),AB10 model
+AB10,Complete framework (+ AES-256-GCM),50 epochs

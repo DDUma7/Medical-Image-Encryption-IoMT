@@ -1,0 +1,17 @@
+{
+ "python": "3.13.18",
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "cudnn": 92900,
+ "medmnist": "3.0.2",
+ "numpy": "2.4.6",
+ "scipy": "1.16.3",
+ "sklearn": "1.6.1",
+ "pandas": "2.2.3",
+ "device": "Tesla T4",
+ "gpu_memory_gb": 15.6,
+ "amp": true,
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "in_colab": true,
+ "notebook_version": "P2-final-multiseed-1.0"
+}

@@ -1,0 +1,67 @@
+{
+  "seed": 42,
+  "train_limit": 5000,
+  "val_limit": 500,
+  "test_limit": 100,
+  "epochs": 50,
+  "batch": 64,
+  "standalone_hp": {
+    "epochs": 50,
+    "batch": 64,
+    "seed": 42,
+    "lr": 0.001,
+    "lr_gan_g": 0.0002,
+    "lr_gan_d": 0.0002,
+    "gan_betas": [
+      0.5,
+      0.999
+    ],
+    "gan_warmup": 10,
+    "lambda_adv": 0.1,
+    "width": 16
+  },
+  "framework_schedule": {
+    "warmup": 12,
+    "rate": 17,
+    "adversarial": 21,
+    "lambda_adv": 0.01,
+    "lr_g": 0.0001,
+    "lr_d": 0.0001,
+    "eval_every": 5
+  },
+  "pixel_ccm": {
+    "p": 5,
+    "q": 7,
+    "k": 12,
+    "order_mod_n": 48,
+    "fixed_positions": 256
+  },
+  "byte_ccm": [
+    1,
+    2,
+    3
+  ],
+  "configs": {
+    "AB01": "CNN only",
+    "AB02": "DWT only",
+    "AB03": "CNN + DWT",
+    "AB04": "GAN only",
+    "AB05": "CCM only",
+    "AB06": "GAN + CCM",
+    "AB07": "Autoencoder only",
+    "AB08": "AES-256-GCM only",
+    "AB09": "CNN + DWT + GAN + AE + CCM (no AES)",
+    "AB10": "Complete framework (+ AES-256-GCM)"
+  },
+  "primary_metrics": [
+    "PSNR (dB)",
+    "SSIM",
+    "Horizontal CC",
+    "Vertical CC",
+    "Diagonal CC",
+    "Information Entropy",
+    "NPCR (%)",
+    "UACI (%)"
+  ],
+  "preliminary_previous_protocol": "12 epochs (3/4/5), FAST_v1, kept unchanged"
+}

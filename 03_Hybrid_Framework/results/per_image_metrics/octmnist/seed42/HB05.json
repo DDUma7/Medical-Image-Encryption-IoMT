@@ -1,0 +1,23 @@
+{
+  "batched_encode_s_per_img": 0.004092481136322022,
+  "batched_decode_s_per_img": 0.01360727310180664,
+  "deploy_bytes": 51936,
+  "model_id": "945bc0a0",
+  "breakdown_mean": {
+    "latent_bytes": 380.0,
+    "residual_bytes": 1707.0,
+    "side_bytes": 3.0,
+    "ll_bytes": 564.84,
+    "plaintext_bytes": 2654.84,
+    "residual_absmax": 61.72
+  },
+  "bound_report": {
+    "c1": 2407063.0,
+    "c2": 1174547721.0,
+    "d1": 6379374.0,
+    "d2": 3410004220.0,
+    "d3": 3360220009.0,
+    "f1": 2408249136.0,
+    "out": 1333620158.0
+  }
+}

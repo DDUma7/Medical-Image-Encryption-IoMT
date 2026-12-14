@@ -1,0 +1,20 @@
+{
+  "batched_encode_s_per_img": 0.0012651228904724122,
+  "batched_decode_s_per_img": 0.006987478733062744,
+  "deploy_bytes": 37888,
+  "model_id": "da9b9f9a",
+  "breakdown_mean": {
+    "latent_bytes": 402.48,
+    "residual_bytes": 2127.92,
+    "side_bytes": 4.0,
+    "ll_bytes": 0.0,
+    "plaintext_bytes": 2534.4,
+    "residual_absmax": 36.17
+  },
+  "bound_report": {
+    "d1": 11108795.0,
+    "d2": 1993275875.0,
+    "d3": 4105467001.0,
+    "out": 1096906128.0
+  }
+}

@@ -1,0 +1,14 @@
+# Paper 3 (hybrid framework, RA-WAEGAN). Versions recorded by the 50-epoch run
+# (logs/environment.json, Google Colab, NVIDIA L4, Python 3.13.18):
+torch==2.14.1        # run used 2.14.1+cu130; install the CUDA build that matches your system
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+matplotlib==3.10.0
+scikit-image==0.25.2
+medmnist==3.0.2
+cryptography==51.0.0
+constriction==0.5.0
+imagecodecs==2026.11.11
+openpyxl
+pytest

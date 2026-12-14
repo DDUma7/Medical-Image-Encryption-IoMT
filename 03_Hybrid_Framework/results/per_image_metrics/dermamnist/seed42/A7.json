@@ -1,0 +1,20 @@
+{
+  "batched_encode_s_per_img": 0.0019766855239868163,
+  "batched_decode_s_per_img": 0.007902705669403076,
+  "deploy_bytes": 40224,
+  "model_id": "c216abf2",
+  "breakdown_mean": {
+    "latent_bytes": 423.36,
+    "residual_bytes": 7193.72,
+    "side_bytes": 12.0,
+    "ll_bytes": 0.0,
+    "plaintext_bytes": 7629.08,
+    "residual_absmax": 53.08
+  },
+  "bound_report": {
+    "d1": 7385424.0,
+    "d2": 3577521702.0,
+    "d3": 4623114683.0,
+    "out": 1920011057.0
+  }
+}

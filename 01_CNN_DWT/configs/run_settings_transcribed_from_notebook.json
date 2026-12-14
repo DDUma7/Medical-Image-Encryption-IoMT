@@ -1,0 +1,23 @@
+{
+  "_source": "Transcribed from code cell 1 and the training/evaluation cells of notebooks/CNN_DWT_Medical_Encryption_v4_Full_Research.ipynb (MODE = \"full\"). The notebook also writes this information to cnn_dwt_v4_full/config.json in its final cell, which was not executed in the supplied copy.",
+  "mode": "full",
+  "datasets": ["octmnist", "organamnist", "tissuemnist"],
+  "image_size": 64,
+  "training_seeds": [42, 123, 2026],
+  "validation_and_test_subset_seed": 42,
+  "train_limit_per_dataset_and_seed": 10000,
+  "validation_images": 2000,
+  "test_images": 500,
+  "batch_size": 64,
+  "max_epochs": 30,
+  "early_stopping_patience_epochs": 5,
+  "optimizer": "Adam",
+  "loss": "mean absolute error between network output and input sub-bands",
+  "learning_rate_study": {"candidates": [0.0001, 0.0005, 0.001], "epochs_per_candidate": 3, "selection": "validation MAE"},
+  "input_domains": ["wavelet (integer Haar)", "spatial (2x2 polyphase)"],
+  "trainable_parameters": 15084,
+  "latent": "8 x 16 x 16, 8-bit (tanh x 127, straight-through rounding)",
+  "evaluated_variants": ["aes_gcm_reference", "chaos_only", "deterministic_dwt", "dwt_chaos", "dwt_neighbor_predictor", "legacy_diffusion", "shake_reference", "spatial_cnn", "trained_dwt_cnn", "untrained_dwt_cnn"],
+  "experimental_cipher": "V2 chaotic permutation + bidirectional modular diffusion; per-image demonstration keys derived from seed + test index (not secret)",
+  "torch_deterministic_algorithms": true
+}

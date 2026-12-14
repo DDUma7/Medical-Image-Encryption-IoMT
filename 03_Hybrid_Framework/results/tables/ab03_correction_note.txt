@@ -1,0 +1,19 @@
+
+AB03 CNN+DWT evaluation correction.
+
+Reconstructed pixel values are clipped before
+uint8 conversion using the corrected evaluator.
+
+Existing trained checkpoints are reused.
+No retraining is performed.
+
+All AB03 metrics are recomputed consistently
+on the current evaluation device.
+
+Differences from the original results are
+documented in ab03_representation_differences.csv.
+
+Cross-GPU numerical differences are a possible
+explanation but have not been conclusively proven.
+
+The original results ZIP remains unchanged.

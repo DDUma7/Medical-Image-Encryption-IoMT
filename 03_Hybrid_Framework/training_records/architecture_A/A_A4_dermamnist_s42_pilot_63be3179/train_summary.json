@@ -1,0 +1,16 @@
+{
+  "params": {
+    "generator": 35892,
+    "encoder": 17944,
+    "decoder": 17948,
+    "discriminator": 25457,
+    "latent_prior": 16,
+    "residual_prior": 12
+  },
+  "best": {
+    "bytes": 6809.75,
+    "epoch": 35
+  },
+  "train_seconds": 35.69971585273743,
+  "epochs": 50
+}

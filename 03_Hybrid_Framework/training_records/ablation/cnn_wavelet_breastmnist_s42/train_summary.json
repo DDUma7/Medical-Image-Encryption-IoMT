@@ -1,0 +1,26 @@
+{
+  "kind": "cnn_wavelet",
+  "params": 6984,
+  "disc_params": 0,
+  "best": {
+    "val_l1": 0.017018288373947144,
+    "epoch": 50
+  },
+  "epochs_completed": 50,
+  "hp": {
+    "epochs": 50,
+    "batch": 64,
+    "seed": 42,
+    "lr": 0.001,
+    "lr_gan_g": 0.0002,
+    "lr_gan_d": 0.0002,
+    "gan_betas": [
+      0.5,
+      0.999
+    ],
+    "gan_warmup": 10,
+    "lambda_adv": 0.1,
+    "width": 16
+  },
+  "train_seconds": 2.0386621952056885
+}

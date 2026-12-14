@@ -1,0 +1,38 @@
+# --- secrets: never commit ---
+keys/
+*.key
+nonce_state.json
+.env
+*.pem
+
+# --- model weights and large artefacts (distribute separately if approved) ---
+*.pt
+*.pth
+*.ckpt
+checkpoints/**/latest.pt
+checkpoints/**/best.pt
+models/
+
+# --- datasets (download from the official MedMNIST source instead) ---
+*.npz
+!03_Hybrid_Framework/results/visual/**/*.npz
+!01_CNN_DWT/results/indices_and_constants/*.npz
+.medmnist/
+datasets/
+drive_local/
+
+# --- run outputs written by the notebooks when executed locally ---
+cnn_dwt_v4_*/
+p3_ext/
+p3_fix/
+*.zip
+
+# --- Python / Jupyter / OS clutter ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

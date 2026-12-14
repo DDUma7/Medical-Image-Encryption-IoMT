@@ -1,0 +1,21 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cu130",
+  "medmnist": "3.0.2",
+  "cryptography": "51.0.0",
+  "constriction": "0.5.0",
+  "imagecodecs": "2026.11.11",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "skimage": "0.25.2",
+  "cuda_available": true,
+  "gpu": "NVIDIA L4",
+  "cuda": "13.0",
+  "cudnn": 92900,
+  "cpu_count": 12,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz"
+}

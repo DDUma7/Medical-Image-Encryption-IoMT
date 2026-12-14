@@ -1,0 +1,50 @@
+{
+  "name": "A3",
+  "arch": "A",
+  "dataset": "organamnist",
+  "seed": 42,
+  "size": 64,
+  "mode": "pilot",
+  "domain": "wavelet",
+  "pilot_train": 5000,
+  "pilot_val": 500,
+  "val_bytes_subset": 64,
+  "max_train_per_epoch": 0,
+  "enc_channels": [
+    16,
+    32,
+    32
+  ],
+  "dec_channels": [
+    32,
+    32,
+    16
+  ],
+  "latent_channels": 8,
+  "latent_down": 2,
+  "use_latent": true,
+  "use_rate": true,
+  "use_gan": true,
+  "lambda_pred": 1.0,
+  "lambda_adv": 0.01,
+  "warmup_epochs": 12,
+  "rate_epochs": 17,
+  "adv_epochs": 21,
+  "qat_epochs": 0,
+  "batch": 64,
+  "lr_g": 0.0001,
+  "lr_d": 0.0001,
+  "eval_every": 5,
+  "weight_bits": 12,
+  "act_bits": 16,
+  "calib_images": 128,
+  "ccm": true,
+  "ccm_params": [
+    1,
+    2,
+    3
+  ],
+  "logistic": false,
+  "digest": false,
+  "equivalence_margin_pct": 1.0
+}

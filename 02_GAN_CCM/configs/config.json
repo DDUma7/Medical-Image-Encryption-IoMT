@@ -1,0 +1,94 @@
+{
+ "config": {
+  "datasets": [
+   "breastmnist",
+   "pneumoniamnist",
+   "dermamnist"
+  ],
+  "img_size": 64,
+  "epochs": 50,
+  "batch_size": 32,
+  "lr": 0.0002,
+  "betas": [
+   0.5,
+   0.999
+  ],
+  "lam_adv": 0.1,
+  "lam_rec": 20.0,
+  "lam_ssim": 5.0,
+  "adv_warmup_frac": 0.4,
+  "base_ch": 32,
+  "n_res": 2,
+  "use_ste": true,
+  "use_amp": true,
+  "bn_recalibrate": true,
+  "bn_recal_images": 512,
+  "d_on_quantized": true,
+  "checkpoint_rule": "best validation PSNR (stored 8-bit path) over all epochs",
+  "seeds": [
+   42,
+   43,
+   44
+  ],
+  "configs": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07"
+  ],
+  "chaos_key": {
+   "x0": 0.3141592653589793,
+   "mu": 3.99,
+   "k_digits": 14,
+   "transient": 1000,
+   "S": 97,
+   "cat_a": 5,
+   "cat_b": 7,
+   "cat_iters": 12,
+   "rounds": 3
+  },
+  "n_npcr_pairs": 200,
+  "npcr_pair_seed": 42,
+  "n_trace_images": 4,
+  "n_save_images": 16,
+  "sensitivity": {
+   "levels": [
+    0.0,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+   ],
+   "perturb_seeds": [
+    1001,
+    1002,
+    1003
+   ],
+   "key_delta_x0": 1e-10
+  },
+  "classifier": {
+   "arch": "SmallCNN",
+   "epochs": 40,
+   "batch_size": 128,
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "seed": 2026,
+   "select_by": "validation AUC"
+  },
+  "timing": {
+   "batch_size": 256,
+   "warmup_batches": 3,
+   "repeats": 10,
+   "seed_for_timing": 42
+  },
+  "hp_study": "completed earlier (8 configurations x 3 seeds x 50 epochs, BreastMNIST validation); H4 selected; NOT repeated",
+  "run_mode": "final"
+ },
+ "fingerprint": "81bdb5814b59bc5bd221a20c2c95123d8f637721bca495328ee22dfddc6e4c6b",
+ "exp_id": "P2MS-81bdb5814b59",
+ "notebook_version": "P2-final-multiseed-1.0",
+ "created": "2026-12-11T07:26:19.136697"
+}

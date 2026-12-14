@@ -1,0 +1,19 @@
+{
+  "mode": "full",
+  "validation_test_subset_seed": 42,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "epochs": 30,
+  "train_limit": 10000,
+  "test_limit": 500,
+  "batch": 64,
+  "torch": "2.14.1+cu130",
+  "medmnist": "3.0.2",
+  "device": "cuda",
+  "python": "3.13.18",
+  "hp": true,
+  "gpu": "Tesla T4"
+}

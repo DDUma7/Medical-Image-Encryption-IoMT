@@ -1,0 +1,52 @@
+[2026-12-11 07:26:19] Created experiment folder /content/drive/MyDrive/GAN_CCM_Paper2/final_multiseed/P2MS-81bdb5814b59
+[2026-12-11 07:28:27] [breastmnist/seed42/gan] COMPLETE: 50 epochs, best epoch 49 (val PSNR 27.855 dB)
+[2026-12-11 07:29:13] [breastmnist/seed42/gan_noadv] COMPLETE: 50 epochs, best epoch 49 (val PSNR 30.259 dB)
+[2026-12-11 07:34:34] [pneumoniamnist/seed42/gan] COMPLETE: 50 epochs, best epoch 25 (val PSNR 27.321 dB)
+[2026-12-11 07:39:16] [pneumoniamnist/seed42/gan_noadv] COMPLETE: 50 epochs, best epoch 50 (val PSNR 27.880 dB)
+[2026-12-11 07:45:53] Resuming existing experiment folder /content/drive/MyDrive/GAN_CCM_Paper2/final_multiseed/P2MS-81bdb5814b59
+[2026-12-11 07:46:05] [breastmnist/seed42/gan] already complete (50 epochs, best epoch 49) - skipped
+[2026-12-11 07:46:05] [breastmnist/seed42/gan_noadv] already complete (50 epochs, best epoch 49) - skipped
+[2026-12-11 07:46:05] [pneumoniamnist/seed42/gan] already complete (50 epochs, best epoch 25) - skipped
+[2026-12-11 07:46:05] [pneumoniamnist/seed42/gan_noadv] already complete (50 epochs, best epoch 50) - skipped
+[2026-12-11 07:46:24] Resuming existing experiment folder /content/drive/MyDrive/GAN_CCM_Paper2/final_multiseed/P2MS-81bdb5814b59
+[2026-12-11 07:46:28] [breastmnist/seed42/gan] already complete (50 epochs, best epoch 49) - skipped
+[2026-12-11 07:46:28] [breastmnist/seed42/gan_noadv] already complete (50 epochs, best epoch 49) - skipped
+[2026-12-11 07:46:28] [pneumoniamnist/seed42/gan] already complete (50 epochs, best epoch 25) - skipped
+[2026-12-11 07:46:28] [pneumoniamnist/seed42/gan_noadv] already complete (50 epochs, best epoch 50) - skipped
+[2026-12-11 07:50:36] Resuming existing experiment folder /content/drive/MyDrive/GAN_CCM_Paper2/final_multiseed/P2MS-81bdb5814b59
+[2026-12-11 07:52:11] [breastmnist/seed42/gan] already complete (50 epochs, best epoch 49) - skipped
+[2026-12-11 07:52:12] [breastmnist/seed42/gan_noadv] already complete (50 epochs, best epoch 49) - skipped
+[2026-12-11 07:52:14] [pneumoniamnist/seed42/gan] already complete (50 epochs, best epoch 25) - skipped
+[2026-12-11 07:52:15] [pneumoniamnist/seed42/gan_noadv] already complete (50 epochs, best epoch 50) - skipped
+[2026-12-11 07:52:21] [dermamnist/seed42/gan] resumed after epoch 24
+[2026-12-11 07:58:10] [dermamnist/seed42/gan] COMPLETE: 50 epochs, best epoch 49 (val PSNR 24.688 dB)
+[2026-12-11 08:07:27] [dermamnist/seed42/gan_noadv] COMPLETE: 50 epochs, best epoch 12 (val PSNR 24.009 dB)
+[2026-12-11 08:08:20] [breastmnist/seed43/gan] COMPLETE: 50 epochs, best epoch 23 (val PSNR 29.312 dB)
+[2026-12-11 08:09:07] [breastmnist/seed43/gan_noadv] COMPLETE: 50 epochs, best epoch 42 (val PSNR 31.272 dB)
+[2026-12-11 08:14:23] [pneumoniamnist/seed43/gan] COMPLETE: 50 epochs, best epoch 40 (val PSNR 27.309 dB)
+[2026-12-11 08:19:02] [pneumoniamnist/seed43/gan_noadv] COMPLETE: 50 epochs, best epoch 43 (val PSNR 27.861 dB)
+[2026-12-11 08:29:10] [dermamnist/seed43/gan] COMPLETE: 50 epochs, best epoch 38 (val PSNR 23.287 dB)
+[2026-12-11 08:38:26] [dermamnist/seed43/gan_noadv] COMPLETE: 50 epochs, best epoch 39 (val PSNR 23.487 dB)
+[2026-12-11 08:39:18] [breastmnist/seed44/gan] COMPLETE: 50 epochs, best epoch 50 (val PSNR 28.434 dB)
+[2026-12-11 08:40:04] [breastmnist/seed44/gan_noadv] COMPLETE: 50 epochs, best epoch 49 (val PSNR 30.227 dB)
+[2026-12-11 08:45:23] [pneumoniamnist/seed44/gan] COMPLETE: 50 epochs, best epoch 47 (val PSNR 27.126 dB)
+[2026-12-11 08:49:58] [pneumoniamnist/seed44/gan_noadv] COMPLETE: 50 epochs, best epoch 39 (val PSNR 27.024 dB)
+[2026-12-11 09:00:06] [dermamnist/seed44/gan] COMPLETE: 50 epochs, best epoch 36 (val PSNR 26.039 dB)
+[2026-12-11 09:09:30] [dermamnist/seed44/gan_noadv] COMPLETE: 50 epochs, best epoch 10 (val PSNR 24.171 dB)
+[2026-12-11 09:09:30] Training stage finished in 77.4 min (this session)
+[2026-12-11 09:09:34] evaluated breastmnist seedNA
+[2026-12-11 09:09:46] evaluated breastmnist seed42
+[2026-12-11 09:09:50] evaluated breastmnist seed43
+[2026-12-11 09:09:54] evaluated breastmnist seed44
+[2026-12-11 09:09:56] evaluated pneumoniamnist seedNA
+[2026-12-11 09:10:14] evaluated pneumoniamnist seed42
+[2026-12-11 09:10:28] evaluated pneumoniamnist seed43
+[2026-12-11 09:10:42] evaluated pneumoniamnist seed44
+[2026-12-11 09:10:57] evaluated dermamnist seedNA
+[2026-12-11 09:12:30] evaluated dermamnist seed42
+[2026-12-11 09:14:01] evaluated dermamnist seed43
+[2026-12-11 09:15:32] evaluated dermamnist seed44
+[2026-12-11 09:53:54] classifier breastmnist: best epoch 19, val {'accuracy': 0.8974358974358975, 'balanced_accuracy': np.float64(0.8696741854636592), 'macro_precision': 0.8696741854636592, 'macro_recall': 0.8696741854636592, 'macro_f1': 0.8696741854636592, 'auc': np.float64(0.9607351712614871)}
+[2026-12-11 09:55:13] classifier pneumoniamnist: best epoch 24, val {'accuracy': 0.9541984732824428, 'balanced_accuracy': np.float64(0.913529467771113), 'macro_precision': 0.9675946859591327, 'macro_recall': 0.913529467771113, 'macro_f1': 0.9366129032258064, 'auc': np.float64(0.9971627154146434)}
+[2026-12-11 09:56:59] classifier dermamnist: best epoch 22, val {'accuracy': 0.7906281156530409, 'balanced_accuracy': np.float64(0.5094190089506249), 'macro_precision': 0.7666797524138678, 'macro_recall': 0.5094190089506249, 'macro_f1': 0.5541554348300851, 'auc': np.float64(0.946514180921041)}
+[2026-12-11 09:57:52] Recomputed M04 PSNR from checkpoint (breastmnist, seed 42): 27.8406 dB = stored 27.8406 dB

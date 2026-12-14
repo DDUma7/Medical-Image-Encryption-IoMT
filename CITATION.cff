@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using the metadata below.
+  The associated research articles are not yet published; their citations
+  will be added here once publication details are available.
+type: software
+title: "Medical-Image-Encryption-IoMT: implementations for the PhD thesis 'A Hybrid Deep Learning Framework utilizing CNN, GAN and Autoencoder for Medical Image Encryption in IoMT'"
+authors:
+  - given-names: Durgadevi
+    family-names: T
+    affiliation: "Department of Computer Science, School of Engineering and Technology, Pondicherry University"
+  - given-names: M.
+    family-names: Sathya
+    affiliation: "Department of Computer Science, School of Engineering and Technology, Pondicherry University"
+keywords:
+  - medical image encryption
+  - Internet of Medical Things
+  - convolutional neural network
+  - discrete wavelet transform
+  - generative adversarial network
+  - autoencoder
+  - logistic map
+  - chaotic cat map
+  - AES-GCM
+# repository-code: https://github.com/DDUma7/Medical-Image-Encryption-IoMT   # add after the repository is created
+# license: <to be chosen by the authors>                                                # no licence has been assigned

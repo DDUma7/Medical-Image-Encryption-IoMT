@@ -1,0 +1,35 @@
+{
+  "kats": [
+    {
+      "kat": 0,
+      "encrypt_match": true,
+      "decrypt_match": true
+    },
+    {
+      "kat": 1,
+      "encrypt_match": true,
+      "decrypt_match": true
+    },
+    {
+      "kat": 2,
+      "encrypt_match": true,
+      "decrypt_match": true
+    }
+  ],
+  "tamper": {
+    "header": 1.0,
+    "nonce": 1.0,
+    "ciphertext": 1.0,
+    "tag": 1.0,
+    "truncation": 1.0,
+    "wrong_key": 1.0
+  },
+  "model_mismatch_rejected": true,
+  "nonces_issued_this_session": 6708,
+  "nonce_duplicates": 0,
+  "cross_device": {
+    "device": "cuda",
+    "images": 64,
+    "mismatching_predictions": 0
+  }
+}

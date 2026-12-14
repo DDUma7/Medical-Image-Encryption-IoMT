@@ -1,0 +1,7 @@
+dataset,train,val,test
+octmnist,5000,500,100
+organamnist,5000,500,100
+tissuemnist,5000,500,100
+breastmnist,546,78,100
+pneumoniamnist,4708,500,100
+dermamnist,5000,500,100

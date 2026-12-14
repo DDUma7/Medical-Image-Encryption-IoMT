@@ -1,0 +1,1 @@
+Transcribed from the printed output of GAN_Chaos_CCM_Medical_Encryption_v2 (3).ipynb, cell 37 (4 decimals). Earlier single-seed (42) 50-epoch H4 run. Kept for documentation only; superseded by the multi-seed experiment.

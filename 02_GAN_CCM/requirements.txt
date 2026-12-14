@@ -1,0 +1,15 @@
+# Paper 2 (GAN + Logistic map + Chaotic Cat Map). Versions recorded by the final run
+# (configs/environment_*.json; Google Colab, Tesla T4, Python 3.13.18):
+torch==2.14.1        # run used 2.14.1+cu130 (CUDA 13.0, cuDNN 9.29); install the build matching your system
+numpy==2.4.6
+scipy==1.16.3
+scikit-learn==1.6.1
+pandas==2.2.3
+medmnist==3.0.2
+matplotlib
+pillow
+# for the smoke test only:
+pytest
+nbclient
+nbformat
+ipykernel

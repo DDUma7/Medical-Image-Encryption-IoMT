@@ -1,0 +1,4 @@
+dataset,channels,size,train,val,test,task,n_classes
+breastmnist,1,64x64,546,78,156,binary-class,2
+pneumoniamnist,1,64x64,4708,524,624,binary-class,2
+dermamnist,3,64x64,7007,1003,2005,multi-class,7

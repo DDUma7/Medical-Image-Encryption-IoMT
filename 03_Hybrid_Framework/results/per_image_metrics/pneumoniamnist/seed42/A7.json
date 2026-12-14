@@ -1,0 +1,20 @@
+{
+  "batched_encode_s_per_img": 0.001385037899017334,
+  "batched_decode_s_per_img": 0.0070766425132751465,
+  "deploy_bytes": 37888,
+  "model_id": "fcc4e1b2",
+  "breakdown_mean": {
+    "latent_bytes": 393.12,
+    "residual_bytes": 2812.48,
+    "side_bytes": 4.0,
+    "ll_bytes": 0.0,
+    "plaintext_bytes": 3209.6,
+    "residual_absmax": 65.09
+  },
+  "bound_report": {
+    "d1": 5729723.0,
+    "d2": 2432863190.0,
+    "d3": 2411296225.0,
+    "out": 1097196092.0
+  }
+}
