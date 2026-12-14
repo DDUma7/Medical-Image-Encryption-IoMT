@@ -1,14 +1,10 @@
 # Medical-Image-Encryption-IoMT
 
-Implementations for the PhD thesis
+
 
 **A Hybrid Deep Learning Framework utilizing CNN, GAN and Autoencoder for Medical Image Encryption in IoMT**
 
-| | |
-|---|---|
-| Research scholar | Durgadevi T |
-| Research supervisor | M. Sathya |
-| Institution | Department of Computer Science, School of Engineering and Technology, Pondicherry University |
+
 
 > **Repository status (read first).** This package was prepared from the final executed notebooks and result archives available to the authors.
 > All three contributions are included, each with its final executed notebook and its original result files. One item is still outstanding: the **executed** copy of the Contribution 3 AB03 correction notebook (its unexecuted procedure and its full corrected results are included).
